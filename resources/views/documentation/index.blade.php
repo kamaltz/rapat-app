@@ -65,11 +65,7 @@
                             </td>
                         </tr>
                     @endforeach
-                    @if($documentations->isEmpty())
-                        <tr>
-                            <td colspan="5" class="text-center">Belum ada dokumentasi.</td>
-                        </tr>
-                    @endif
+
                 </tbody>
             </table>
         </div>
@@ -105,7 +101,8 @@
                     previous: "<",
                     next: ">"
                 },
-                lengthMenu: "Tampilkan _MENU_ entri"
+                lengthMenu: "Tampilkan _MENU_ entri",
+                emptyTable: "Belum ada dokumentasi."
             },
         });
 
